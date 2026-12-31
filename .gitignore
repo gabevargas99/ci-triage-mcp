@@ -3,3 +3,9 @@ dist/
 .env
 .vibe-wise/
 data/logs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
